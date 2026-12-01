@@ -1,5 +1,11 @@
 # Aulae · Campus digital
 
+## Desenvolvido por
+
+- Douglas Henrique
+- Felipe Moreira
+- Renan Santana
+
 Aplicação EAD em português para estudantes, docentes e administração. O pacote inclui o cliente web responsivo, o servidor, as migrações SQL, dados de demonstração e três microaulas originais de ADS com vídeo, legendas e guias em PDF.
 
 ## Telas do sistema
@@ -669,3 +675,4 @@ O primeiro comando inicia servidores temporários e testa as regras e a persist�
 - [Exemplo de chamada da API](docs/API.md)
 - [Operação, privacidade e retenção](docs/PRIVACIDADE.md)
 - [Guia rápido para Windows e acesso pelo celular](TUTORIAL-RODAR-WINDOWS.md)
+- 
