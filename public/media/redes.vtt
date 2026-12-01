@@ -1,0 +1,33 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Quando o endereço ainda não está em cache, o resolvedor
+procura os registros necessários.
+
+00:00:06.000 --> 00:00:12.000
+O DNS associa nomes a dados. O endereço encontrado
+permite tentar a conexão.
+
+00:00:12.000 --> 00:00:19.000
+O transporte estabelece a conexão. O TLS negocia
+proteção e permite verificar o certificado do servidor.
+
+00:00:19.000 --> 00:00:25.000
+Com o canal pronto, a aplicação pode enviar uma
+requisição HTTP.
+
+00:00:25.000 --> 00:00:31.000
+O método GET solicita a representação de um recurso.
+
+00:00:31.000 --> 00:00:37.000
+Um status 200 indica sucesso. Um 404 informa que o
+recurso não foi encontrado.
+
+00:00:37.000 --> 00:00:43.000
+Use os registros do seu próprio aplicativo para
+identificar até onde o fluxo chegou.
+
+00:00:43.000 --> 00:00:49.000
+No guia, compare duas falhas e escreva uma hipótese
+verificável para cada cenário.
+

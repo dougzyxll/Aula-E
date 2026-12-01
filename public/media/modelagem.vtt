@@ -1,0 +1,33 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Um curso precisa registrar quem estuda o quê.
+
+00:00:06.000 --> 00:00:12.000
+Uma lista de disciplinas dentro do cadastro do aluno
+dificulta consultas e validações.
+
+00:00:12.000 --> 00:00:18.000
+As chaves estrangeiras apontam para registros
+existentes nas tabelas de origem.
+
+00:00:18.000 --> 00:00:25.000
+O par aluno e disciplina pode ser a chave primária
+quando o vínculo é único.
+
+00:00:25.000 --> 00:00:31.000
+Se a pessoa pode repetir a disciplina, a chave anterior
+é insuficiente.
+
+00:00:31.000 --> 00:00:38.000
+Crie uma oferta por período e turma. A matrícula passa
+a identificar o aluno e a oferta.
+
+00:00:38.000 --> 00:00:44.000
+Uma restrição de unicidade impede duplicatas. A chave
+estrangeira evita registros órfãos.
+
+00:00:44.000 --> 00:00:50.000
+Pratique no guia de apoio: modele a participação de
+leitores em clubes de leitura.
+

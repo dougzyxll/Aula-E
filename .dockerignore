@@ -1,0 +1,7 @@
+.git
+.env
+node_modules
+data
+tests
+.browser
+__pycache__

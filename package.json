@@ -1,0 +1,22 @@
+{
+  "name": "aulae-campus",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.10.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "python tests/e2e.py",
+    "qa": "node scripts/browser-test.js",
+    "privacy": "node --env-file-if-exists=.env scripts/privacy.js"
+  },
+  "optionalDependencies": {
+    "pg": "8.16.3",
+    "nodemailer": "7.0.12",
+    "@aws-sdk/client-s3": "^3.900.0"
+  }
+}

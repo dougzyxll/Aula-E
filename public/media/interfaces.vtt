@@ -1,0 +1,33 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Escreva o que o aluno precisa saber junto ao campo.
+
+00:00:06.000 --> 00:00:12.000
+Um rótulo permanente continua visível depois que o
+arquivo é escolhido.
+
+00:00:12.000 --> 00:00:18.000
+Evite apenas pintar a borda de vermelho. Inclua o
+motivo em texto.
+
+00:00:18.000 --> 00:00:24.000
+Associe a mensagem ao campo e mantenha preenchidos os
+demais dados.
+
+00:00:24.000 --> 00:00:30.000
+Durante o envio, impeça cliques duplicados e informe o
+estado de espera.
+
+00:00:30.000 --> 00:00:36.000
+Se a conexão cair, apresente uma opção de tentar
+novamente.
+
+00:00:36.000 --> 00:00:42.000
+A pessoa deve localizar o foco e conseguir agir sem o
+mouse.
+
+00:00:42.000 --> 00:00:49.000
+No guia de apoio, identifique os estados do formulário
+e escreva mensagens para cada um.
+
